@@ -1,4 +1,4 @@
-import streamlit as st  <- This is Streamlit wrapper
+import streamlit as st 
 
 html_code = """
    <style>...  <- THIS IS YOUR WEBPAGE CODE!
